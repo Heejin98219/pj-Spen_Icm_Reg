@@ -1,0 +1,41 @@
+/* 눈누 호출 */
+@font-face {
+  font-family: 'OmuDaye';
+  src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2304-01@1.0/omyu_pretty.woff2')
+    format('woff2');
+  font-weight: normal;
+  font-display: swap;
+}
+
+/* 폰트 설정 */
+* {
+  font-family: 'OmuDaye';
+}
+
+/* TitleComponents.jsx */
+.webTitle {
+  font-size: 2.7rem;
+  margin-top: 2rem;
+  text-align: center;
+}
+
+/* LgnAndJoin */
+.AboutLogn-ul {
+  list-style: none;
+  display: flex;
+  justify-content: right;
+  width: 70%;
+  text-align: center;
+  margin: 0 auto;
+
+  & > li {
+    font-size: 1.3rem;
+    margin-top: 2rem;
+  }
+  & > :hover {
+    cursor: pointer;
+    font-weight: bold;
+    color: blueviolet;
+    text-decoration: underline;
+  }
+}
